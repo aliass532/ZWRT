@@ -25,6 +25,7 @@ jobs:
         device:
           - zte_zxslc-sr1010
           - star_sg350h
+          - zte_hx5_fm1pro
     env:
       DEVICE: ${{ matrix.device }}
       MESH_PACKAGES: zmeshd zmeshd-ir zmesh-ctl luci-app-zmesh luci-i18n-zmesh-zh-cn
